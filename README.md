@@ -1,6 +1,6 @@
 <div align="center">
 
-#FinPulse – AI-Driven Liquidity Risk Intelligence Platform 
+# FinPulse – AI-Driven Liquidity Risk Intelligence Platform
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://finpulse-4emtrj3zww3kb4cmfxi6vl.streamlit.app/)
 
